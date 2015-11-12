@@ -25,9 +25,9 @@ For further details consult the [official rules](http://ludumdare.com/compo/rule
 SpringCabal is a Ludum dare team originating from the SpringRTS community, organized by the motivation to use the SpringRTS engine. To join the SpringCabal team, make a post in the SpringRTS forums (https://springrts.com/phpbb/index.php) in the Ludum Dare thread active at the time. The minimum requirement is to posses some development ability (programming, 2D/3D art, audio, etc.) but more importantly to have **good communication skills**. 
 
 ### Previous entries
-Ludum Dare 32: [Gravitas](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=52862)
-Ludum Dare 33 Prep: [Zeus vs Bunnies](http://ludumdare.com/compo/ludum-dare-33-warmup/?action=preview&uid=52862)
-Ludum Dare 33: [Area 17](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=52862)
+* Ludum Dare 32: [Gravitas](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=52862)
+* Ludum Dare 33 Prep: [Zeus vs Bunnies](http://ludumdare.com/compo/ludum-dare-33-warmup/?action=preview&uid=52862)
+* Ludum Dare 33: [Area 17](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=52862)
 
 # Development
 
