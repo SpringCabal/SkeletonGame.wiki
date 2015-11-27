@@ -32,13 +32,22 @@ SpringCabal is a Ludum dare team originating from the SpringRTS community, organ
 # Development
 
 ### Tools
-We use Google Hangouts for communication and Google Docs for documentation. Github Issues are used for issue tracking and to provide an overview of the current project status and task assignment. Github itself is used for any game repositories, while larger files may need to be hosted using third party services (although [Github supports large files](https://github.com/blog/1986-announcing-git-large-file-storage-lfs)).
-TODO: Add tutorials/manuals for each of the extra libraries (perhaps in separate wiki pages): 
+Communication:
+* [Google Hangouts](https://hangouts.google.com/): real time communication
+* [Google Documents](https://docs.google.com/): design documents
+* [Github issues](https://github.com/SpringCabal/): specific issue discussion and project status tracking
+
+Github Issues are used for issue tracking and to provide an overview of the current project status and task assignment. Github itself is used for any game repositories, while larger files may need to be hosted using third party services (although [Github supports large files](https://github.com/blog/1986-announcing-git-large-file-storage-lfs)).
+
+Game repository components:
 * SpringABC (using gajop's chili instead)
 * analytics
 * lups
 * modelshaders
 * S44 style OO defs
+* i18n
+* chonsole
+* liblobby
 * and a bunch of other useful custom widgets and gadgets
 
 ### Process
