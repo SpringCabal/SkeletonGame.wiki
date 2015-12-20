@@ -28,12 +28,13 @@ SpringCabal is a Ludum dare team originating from the SpringRTS community, organ
 * Ludum Dare 32: [Gravitas](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=52862)
 * Ludum Dare 33 Prep: [Zeus vs Bunnies](http://ludumdare.com/compo/ludum-dare-33-warmup/?action=preview&uid=52862)
 * Ludum Dare 33: [Area 17](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=52862)
+* Ludum Dare 34: [Flove](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=52862)
 
 # Development
 
 ### Tools
 Communication:
-* [Google Hangouts](https://hangouts.google.com/): real time communication
+* [Gitter](https://gitter.im/SpringCabal/): Real time communication (sign in with the Github account). There is a separate room for each Ludum Dare.
 * [Google Documents](https://docs.google.com/): design documents
 * [Github issues](https://github.com/SpringCabal/): specific issue discussion and project status tracking
 
