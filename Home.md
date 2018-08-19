@@ -30,6 +30,7 @@ SpringCabal is a Ludum dare team originating from the SpringRTS community, organ
 * Ludum Dare 33: [Area 17](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=52862)
 * Ludum Dare 34: [Flove](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=52862)
 * Ludum Dare 35: [Parts Needed](http://ludumdare.com/compo/ludum-dare-35/?action=preview&uid=52862)
+* Ludum Dare 42: [My Cube](https://ldjam.com/events/ludum-dare/42/my-cube)
 
 # Development
 
