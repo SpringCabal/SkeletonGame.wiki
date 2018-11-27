@@ -36,7 +36,7 @@ SpringCabal is a Ludum dare team originating from the SpringRTS community, organ
 
 ### Tools
 Communication:
-* [Gitter](https://gitter.im/SpringCabal/): Real time communication (sign in with the Github account). There is a separate room for each Ludum Dare.
+* [Discord](https://discordapp.com/invite/nvf9PdG ): Real time communication.
 * [Google Documents](https://docs.google.com/): design documents
 * [Github issues](https://github.com/SpringCabal/): specific issue discussion and project status tracking
 
